@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee House Menu</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap" rel="stylesheet">   
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <!-- <div class="more-btn">☰</div> -->
+     <div class="more-btn">MENU</div>
+
+    <div class="menu-item active" data-target="espresso">
+      <div class="icon"><i class="fa-brands fa-java"></i></div>
+      <span>ESPRESSO</span>
+    </div>
+
+    <div class="menu-item" data-target="Drinks">
+      <div class="icon"><i class="fa-solid fa-martini-glass-citrus"></i></div>
+      <span>Drinks</span>
+    </div>
+
+    <div class="menu-item" data-target="pastry">
+      <div class="icon"><img src="pastry.png"></div>
+      <span>PASTRY</span>
+    </div>
+
+    <div class="menu-item" data-target="burger">
+      <div class="icon"><i class="fa-solid fa-burger"></i></div>
+      <span>BURGER</span>
+    </div>
+
+    <div class="menu-item" data-target="pizza">
+      <div class="icon">🍕</div>
+      <span>PIZZA</span>
+    </div>
+
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+
+    <div class="logo-box">
+        <div class="content">
+            <h1>Coffee House</h1>
+            <img src="Brand.png" alt="Brand Logo">
+        </div>
+    </div>
+
+
+    <!-- ESPRESSO -->
+    <div class="menu-section active-section" id="espresso">
+
+      <div class="card">
+        <img src="coffee 1.jpg" alt="">
+        <div class="text">
+            <h2>Cappucino</h2>
+            <p>₹120</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+             <h2>Matcha</h2>
+            <p>₹150</p>
+        </div>
+        <img src="coffee 2.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="coffee 3.jpg" alt="">
+        <div class="text">
+            <h2>Espresso</h2>
+            <p>₹100</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+            <h2>Caramel Machiato</h2>
+            <p>₹159</p>
+        </div>
+        <img src="coffee 4.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="coffee 5.jpg" alt="">
+        <div class="text">
+            <h2>Latte</h2>
+            <p>₹125</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+            <h2>Affogato</h2>
+            <p>₹175</p>
+        </div>
+        <img src="coffee 6.jpg" alt="">
+      </div>
+
+    </div>
+
+    <!-- COLD -->
+    <div class="menu-section" id="Drinks">
+
+      <div class="card">
+        <img src="Drink 1.jpg" alt="">
+        <div class="text">
+            <h2>Berry Lagon</h2>
+            <p>₹120</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+            <h2>Blue Lagon</h2>
+            <p>₹150</p>
+        </div>
+        <img src="Drink 2.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="Drink 3.jpg" alt="">
+        <div class="text">
+            <h2>Strawberry Lagon</h2>
+            <p>₹100</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+            <h2>Strawberry Shake</h2>
+            <p>₹120</p>
+        </div>
+        <img src="Drink 4.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="Drink 5.jpg" alt="">
+        <div class="text">
+            <h2>Banana Shake</h2>
+            <p>₹150</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+            <h2>Lemonade</h2>
+            <p>₹120</p>
+        </div>
+        <img src="Drink 6.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="Drink 7.jpg" alt="">
+        <div class="text">
+            <h2>Melon Shake</h2>
+            <p>₹120</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PASTRY -->
+    <div class="menu-section" id="pastry">
+
+        <div class="card">
+        <img src="Pastry 1.jpg" alt="">
+        <div class="text">
+            <h2>Berry Cheesecake</h2>
+            <p>₹120</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+             <h2>Mango Cheesecake</h2>
+            <p>₹150</p>
+        </div>
+        <img src="Pastry 2.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="Pastry 3.jpg" alt="">
+        <div class="text">
+            <h2>Lemon Cheesecake</h2>
+            <p>₹100</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+             <h2>Biscoff Lemon</h2>
+            <p>₹120</p>
+        </div>
+        <img src="Pastry 4.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="Pastry 5.jpg" alt="">
+        <div class="text">
+            <h2>Mango Tart</h2>
+            <p>₹80</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+             <h2>Brownie</h2>
+            <p>₹75</p>
+        </div>
+        <img src="Pastry 6.jpg" alt="">
+      </div>
+
+    </div>
+
+    <!-- BURGER -->
+    <div class="menu-section" id="burger">
+
+      <div class="card">
+        <img src="Burger 1.jpg" alt="">
+        <div class="text">
+            <h2>Veg Burger</h2>
+            <p>₹120</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+             <h2>Chicken Burger</h2>
+            <p>₹150</p>
+        </div>
+        <img src="Burger 2.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="Burger 3.jpg" alt="">
+        <div class="text">
+            <h2>Chicken Cheese Burger</h2>
+            <p>₹180</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+             <h2>Double Chicken Burger</h2>
+            <p>₹210</p>
+        </div>
+        <img src="Burger 4.jpg" alt="">
+      </div>
+
+    </div>
+
+    <!-- PIZZA -->
+    <div class="menu-section" id="pizza">
+
+      <div class="card">
+        <img src="Pizza 1.jpg" alt="">
+        <div class="text">
+            <h2>Veg Pizza</h2>
+            <p>₹99</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+             <h2>Chicken Pizza</h2>
+            <p>₹139</p>
+        </div>
+        <img src="Pizza 2.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="Pizza 3.jpg" alt="">
+        <div class="text">
+            <h2>Margherita Pizza</h2>
+            <p>₹129</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="text">
+             <h2>Extra Cheese Pizza</h2>
+            <p>₹139</p>
+        </div>
+        <img src="Pizza 4.jpg" alt="">
+      </div>
+
+      <div class="card">
+        <img src="Pizza 5.jpg" alt="">
+        <div class="text">
+            <h2>Pizza Meal</h2>
+            <p>₹179</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
